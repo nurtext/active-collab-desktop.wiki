@@ -1,1 +1,5 @@
-Welcome to the active-collab-desktop wiki!
+# Active Collab Desktop Wiki
+
+## Contents
+
+- Pointing to [self-hosted installations]()
