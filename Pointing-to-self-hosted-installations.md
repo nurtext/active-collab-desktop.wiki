@@ -1,4 +1,6 @@
-In order to point **Active Collab Desktop** to a self-hosted installation, you'll need to edit the _settings.json_ file.
+**Quit the app if it's already running.**
+
+In order to point the desktop application to a self-hosted installation, you'll need to edit the _settings.json_ file.
 
 This file is located under the following path:
 
@@ -15,7 +17,13 @@ This file is located under the following path:
 **If the file already exists, it may look like this:**
 
 ```json
-{"lastWindowState": {"x": 1092,"y": 188,"width": 1493,"height": 907}}
+{"lastWindowState": {"x": 1092, "y": 188, "width": 1493, "height": 907}}
 ```
 
-Now simply add `, "acURL": "https://yourdomain.com/your-active-collab-installation"` before the last ending curly bracket.
+Now simply add `, "acURL": "https://yourdomain.com/your-active-collab-installation"` right before the last ending curly bracket. Your file should now look like this:
+
+```json
+{"lastWindowState": {"x": 1092, "y": 188, "width": 1493, "height": 907}, "acURL":" https://yourdomain.com/your-active-collab-installation"}
+```
+
+Go start the application and you should be presented with the login to your self-hosted installation of Active Collab!
