@@ -9,6 +9,7 @@ This file is located under the following path:
 - `~/Library/Application Support/Active Collab Desktop/` on Mac OS X
 
 *Note for Mac OS X*
+
 The tilde `~` is a shortcut to the user's home directory, which expands to `/Users/yourusername/`
 
 **If the file doesn't exist yet, create an empty file and insert the following content:**
